@@ -1,0 +1,25 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Database and encryption key
+attendance.db
+*.db
+secret.key
+
+# Logs
+*.log
+AttendanceLogs/
+app_log.txt
+
+# Local environment variables
+.env
+
+# System files
+.DS_Store
+.idea/
+.vscode/
